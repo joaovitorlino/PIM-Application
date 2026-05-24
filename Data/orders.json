@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1001,
+    "customerName": "João Pereira",
+    "customerPhone": "(13) 99999-1111",
+    "shippingAddress": "Rua das Palmeiras, 120 - Santos/SP",
+    "orderDate": "2026-05-01",
+    "deadline": "2026-05-05",
+    "status": "Pedidos pendentes",
+    "stockDeducted": false,
+    "items": [
+      {
+        "productName": "Ração Golden Fórmula 15kg",
+        "quantity": 2,
+        "unitPrice": 159.90
+      },
+      {
+        "productName": "Coleira Antipulgas",
+        "quantity": 1,
+        "unitPrice": 39.90
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "customerName": "Mariana Costa",
+    "customerPhone": "(13) 98888-2222",
+    "shippingAddress": "Av. Brasil, 500 - São Vicente/SP",
+    "orderDate": "2026-05-01",
+    "deadline": "2026-05-04",
+    "status": "Preparando para envio",
+    "stockDeducted": false,
+    "items": [
+      {
+        "productName": "Brinquedo Mordedor",
+        "quantity": 3,
+        "unitPrice": 15.00
+      }
+    ]
+  }
+]

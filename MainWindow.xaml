@@ -1,0 +1,90 @@
+<Window x:Class="MeuApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Login"
+        Height="520"
+        Width="420"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#111827">
+
+	<Grid>
+		<Border Width="340"
+                Padding="28"
+                Background="#1F2937"
+                CornerRadius="18"
+                VerticalAlignment="Center"
+                HorizontalAlignment="Center">
+
+			<StackPanel>
+
+				<TextBlock Text="Bem-vindo"
+                           Foreground="White"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,8"/>
+
+				<TextBlock Text="Entre para acessar o sistema"
+                           Foreground="#9CA3AF"
+                           FontSize="14"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,30"/>
+
+				<TextBlock Text="Usuário"
+                           Foreground="#D1D5DB"
+                           FontSize="13"
+                           Margin="0,0,0,6"/>
+
+				<TextBox x:Name="UsernameTextBox"
+                         Height="42"
+                         FontSize="15"
+                         Padding="12,0"
+                         Background="#374151"
+                         Foreground="White"
+                         BorderThickness="0"
+                         VerticalContentAlignment="Center"
+                         Margin="0,0,0,18"/>
+
+				<TextBlock Text="Senha"
+                           Foreground="#D1D5DB"
+                           FontSize="13"
+                           Margin="0,0,0,6"/>
+
+				<PasswordBox x:Name="PasswordBox"
+                             Height="42"
+                             FontSize="15"
+                             Padding="12,0"
+                             Background="#374151"
+                             Foreground="White"
+                             BorderThickness="0"
+                             VerticalContentAlignment="Center"
+                             Margin="0,0,0,22"/>
+
+				<TextBlock x:Name="ErrorTextBlock"
+                           Text=""
+                           Foreground="#F87171"
+                           FontSize="13"
+                           TextAlignment="Center"
+                           Margin="0,0,0,14"/>
+
+				<Button Content="Entrar"
+                        Height="44"
+                        Background="#2563EB"
+                        Foreground="White"
+                        FontSize="15"
+                        FontWeight="Bold"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="LoginButton_Click"/>
+
+				<TextBlock Text="Usuário teste: admin | Senha: 123456"
+                           Foreground="#6B7280"
+                           FontSize="12"
+                           TextAlignment="Center"
+                           Margin="0,22,0,0"/>
+
+			</StackPanel>
+		</Border>
+	</Grid>
+</Window>

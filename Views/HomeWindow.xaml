@@ -1,0 +1,123 @@
+<Window x:Class="MeuApp.Views.HomeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Painel Principal"
+        Height="720"
+        Width="1180"
+        WindowStartupLocation="CenterScreen"
+        Background="#F3F4F6">
+
+	<Grid>
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition Width="240"/>
+			<ColumnDefinition Width="*"/>
+		</Grid.ColumnDefinitions>
+
+		<Border Grid.Column="0"
+                Background="#111827">
+
+			<DockPanel Margin="20">
+
+				<StackPanel DockPanel.Dock="Top">
+
+					<TextBlock Text="PetManiac"
+                               Foreground="White"
+                               FontSize="28"
+                               FontWeight="Bold"
+                               Margin="0,10,0,6"/>
+
+					<TextBlock x:Name="LoggedUserTextBlock"
+                               Text="Usuário logado"
+                               Foreground="#9CA3AF"
+                               FontSize="13"
+                               Margin="0,0,0,40"/>
+
+					<Button x:Name="OrdersMenuButton"
+                            Content="Pedidos"
+                            Height="44"
+                            Background="#2563EB"
+                            Foreground="White"
+                            FontWeight="Bold"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Margin="0,0,0,12"
+                            Click="OrdersMenuButton_Click"/>
+
+					<Button x:Name="InventoryMenuButton"
+                            Content="Estoque"
+                            Height="44"
+                            Background="#1F2937"
+                            Foreground="#D1D5DB"
+                            FontWeight="Bold"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Margin="0,0,0,12"
+                            Click="InventoryMenuButton_Click"/>
+
+					<Button x:Name="AppointmentsMenuButton"
+                            Content="Agendamentos"
+                            Height="44"
+                            Background="#1F2937"
+                            Foreground="#D1D5DB"
+                            FontWeight="Bold"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            Margin="0,0,0,12"
+                            Click="AppointmentsMenuButton_Click"/>
+
+				</StackPanel>
+
+				<Button Content="Sair"
+                        DockPanel.Dock="Bottom"
+                        Height="44"
+                        Background="#991B1B"
+                        Foreground="White"
+                        FontWeight="Bold"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Margin="0,0,0,10"
+                        Click="LogoutButton_Click"/>
+
+			</DockPanel>
+		</Border>
+
+		<Grid Grid.Column="1"
+              Margin="35">
+
+			<Grid.RowDefinitions>
+				<RowDefinition Height="Auto"/>
+				<RowDefinition Height="Auto"/>
+				<RowDefinition Height="*"/>
+			</Grid.RowDefinitions>
+
+			<StackPanel Grid.Row="0"
+                        Margin="0,0,0,22">
+
+				<TextBlock x:Name="PageTitleTextBlock"
+                           Text="Pedidos"
+                           FontSize="32"
+                           FontWeight="Bold"
+                           Foreground="#111827"
+                           Margin="0,0,0,8"/>
+
+				<TextBlock x:Name="PageSubtitleTextBlock"
+                           Text="Gerencie os pedidos da loja."
+                           FontSize="16"
+                           Foreground="#6B7280"/>
+
+			</StackPanel>
+
+			<StackPanel x:Name="TopControlsPanel"
+                        Grid.Row="1"
+                        Margin="0,0,0,22"/>
+
+			<ScrollViewer Grid.Row="2"
+                          VerticalScrollBarVisibility="Auto">
+
+				<StackPanel x:Name="ContentPanel"/>
+
+			</ScrollViewer>
+
+		</Grid>
+	</Grid>
+</Window>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "productName": "Ração Golden Fórmula 15kg",
+    "category": "Ração",
+    "price": 159.90,
+    "stockQuantity": 12
+  },
+  {
+    "id": 2,
+    "productName": "Coleira Antipulgas",
+    "category": "Acessório",
+    "price": 39.90,
+    "stockQuantity": 25
+  },
+  {
+    "id": 3,
+    "productName": "Brinquedo Mordedor",
+    "category": "Brinquedo",
+    "price": 15.00,
+    "stockQuantity": 40
+  },
+  {
+    "id": 4,
+    "productName": "Cama Pet Média",
+    "category": "Conforto",
+    "price": 120.00,
+    "stockQuantity": 8
+  }
+]
